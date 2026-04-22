@@ -1,0 +1,6 @@
+# NEVER commit the private key
+key.pem
+*.pem
+
+# Generated .well-known file (public key only, but no reason to track)
+mcp-registry-auth
